@@ -24,7 +24,7 @@ Key data quality steps applied before analysis:
 * **Logistics Performance:** Average shipping days for delivered orders and country-level revenue comparison.
 
 ## Dashboard Preview
-![Executive Summary Preview](executive_summary.png)
+![Executive Summary Preview](2.png)
 
 ## Conclusion
 Structured data cleaning and standardized KPI tracking make cross-border sales, returns, and fulfillment performance much easier to audit and compare across markets and product categories. This workflow can be expanded further with automated reporting and BI visualizations.
